@@ -43,14 +43,14 @@ body {
   border-radius: 0.3em;
   color: whitesmoke;
   font-size: 1.5em;
-  background: rgba(255, 139, 218, 0.7) 0%;
+  background: rgba(70, 116, 245, 0.7) 0%;
   cursor: pointer; /*カーソルをポインターの形（かたち）にする*/
 }
 /* 01-04 add 疑似クラス*/
 #btn99:hover {
   background: linear-gradient(
-    rgba(255, 139, 218, 0.7) 0%,
-    rgba(70, 116, 245, 0.7) 100%
+    rgba(70, 116, 245, 0.7) 0%,
+    rgba(255, 139, 218, 0.7) 100%
   );
 }
 
