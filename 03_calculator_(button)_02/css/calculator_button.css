@@ -33,27 +33,35 @@ body {
   text-align: center;
 }
 /*******************************************************/
-/* backボタン                                           */
+/* backボタン                                          */
 /*******************************************************/
 .back {
   text-align: left;
 }
+
 #btn99 {
   padding: 0.5em;
+  border: 2px solid rgba(255, 255, 255, 0.9);
   border-radius: 0.3em;
-  color: whitesmoke;
+  color: #ffffff;
   font-size: 1.5em;
-  background: rgba(70, 116, 245, 0.7) 0%;
-  cursor: pointer; /*カーソルをポインターの形（かたち）にする*/
-}
-/* 01-04 add 疑似クラス*/
-#btn99:hover {
-  background: linear-gradient(
-    rgba(70, 116, 245, 0.7) 0%,
-    rgba(255, 139, 218, 0.7) 100%
-  );
+  font-weight: bold;
+  background: rgba(115, 168, 242, 0.85);
+  box-shadow: 0 4px 12px rgba(85, 115, 165, 0.22);
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
 }
 
+#btn99:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(
+    135deg,
+    rgba(115, 168, 242, 0.92) 0%,
+    rgba(255, 165, 214, 0.92) 100%
+  );
+}
 /*******************************************************/
 /* ヘッダー                                             */
 /*******************************************************/
